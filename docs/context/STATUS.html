@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="source-sha256" content="219753c76454a08c7799a800a730fa197b0acc0cc2cbda513ae459102c0f41a2"><title>Status</title>
+<style>:root{color-scheme:light dark}body{max-width:52rem;margin:auto;padding:1.5rem;font:17px/1.6 system-ui;overflow-wrap:anywhere}a{color:#1764ad}h1,h2,h3{line-height:1.2}h2{margin-top:2rem}img{max-width:100%}li{margin:.5rem 0}pre{overflow:auto;background:#8882;padding:1rem;border-radius:.5rem}code{font-size:.89em}table{display:block;overflow:auto;border-collapse:collapse}td,th{border:1px solid #8886;padding:.5rem} @media(prefers-color-scheme:dark){a{color:#92cafa}}</style></head><body><main><h1 id="status">Status</h1>
+<p>Development is shelved as of December 22, 2026. See the <a href="../../README.html#resume-development">restart instructions</a>. The following entries describe earlier work.</p>
+<h2 id="last-implementation-phase">Last implementation phase</h2>
+<p>Native SwiftUI implementation complete, search-first UI polished, simulator-verified, and installed on the connected iPhone.</p>
+<h2 id="what-exists">What Exists</h2>
+<ul>
+<li>The original migration used an ignored checkout in <code>reference/OTf-exercises</code>. A fresh clone omits it.</li>
+<li>Source app inspected for structure, data model, search, filters, media, and user state.</li>
+<li><code>IMPLEMENTATION_PLAN.md</code> written before coding.</li>
+<li>Standalone Xcode project created at <code>OTFExercises.xcodeproj</code>.</li>
+<li>Real JSON data and thumbnails bundled into the iOS app.</li>
+<li>Bundled catalogue synced from website <code>main</code> at <code>4567fd5</code> on 2026-09-23: 778 exercises, 1,405 videos, and a bundled thumbnail for every video, including TikTok.</li>
+<li>Default browse order matches the web (leading punctuation ignored, digit-led titles last); facet labels match the web (Y-Bell, TRX Straps, BOSU); empty equipment reads &quot;Equipment not specified&quot; rather than implying bodyweight.</li>
+<li>About sheet (toolbar info button) and list/detail footer carry the unofficial-fan-directory disclaimer and link to the web app.</li>
+<li>Portfolio screenshots in <code>docs/screenshots/</code>; debug launch arguments stage screens for <code>simctl</code> captures.</li>
+<li>Directory UI polished with a persistent prominent custom search field, refreshed cards, filter affordance, detail hero, media cards, and purpose-built app icon.</li>
+<li>App target configured for automatic signing with team <code>PY5P84CUHB</code>.</li>
+<li>Unit and UI tests added.</li>
+<li>Deliverable docs added: README, architecture, data model, media handling, QA, and migration notes.</li>
+</ul>
+<h2 id="verification-so-far">Verification So Far</h2>
+<ul>
+<li>Full test scheme succeeded after the UI polish with 6 unit tests and 2 UI tests.</li>
+<li>Visual QA covered the search-first directory, detail navigation/back, search results, filter sheet, and app icon on iPhone 17 Pro simulator.</li>
+<li>Physical-device build, signing, install, and launch succeeded on Vishal&#39;s iPhone.</li>
+<li>2026-09-23: full scheme passes on iPhone 17 Pro simulator with 9 unit tests and 3 UI tests (plus 1 opt-in walkthrough test, skipped by default).</li>
+</ul>
+<h2 id="open-items">Open Items</h2>
+<ul>
+<li>Optional: add future favorites only if product scope expands beyond the source web app.</li>
+</ul>
+</main></body></html>

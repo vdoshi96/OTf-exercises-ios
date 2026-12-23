@@ -1,12 +1,14 @@
 # Status
 
-## Current Phase
+Development is shelved as of December 22, 2026. See the [restart instructions](../../README.md#resume-development). The following entries describe earlier work.
+
+## Last implementation phase
 
 Native SwiftUI implementation complete, search-first UI polished, simulator-verified, and installed on the connected iPhone.
 
 ## What Exists
 
-- Web reference cloned into `reference/OTf-exercises`.
+- The original migration used an ignored checkout in `reference/OTf-exercises`. A fresh clone omits it.
 - Source app inspected for structure, data model, search, filters, media, and user state.
 - `IMPLEMENTATION_PLAN.md` written before coding.
 - Standalone Xcode project created at `OTFExercises.xcodeproj`.

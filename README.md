@@ -1,5 +1,15 @@
 # OTF Exercises for iPhone (unofficial)
 
+**Shelved on December 22, 2026.** The last development snapshot, `d7aed0b`, bundles 778 exercises and 1,405 videos for offline search. The September 23 simulator run passed nine unit tests and three UI tests. The opt-in walkthrough was skipped.
+
+## Resume development
+
+1. Run `git clone https://github.com/vdoshi96/OTf-exercises-ios.git` and `cd OTf-exercises-ios`.
+2. Open `OTFExercises.xcodeproj` in Xcode 26 or later. Select the `OTFExercises` scheme and an iPhone simulator running iOS 17 or later.
+3. Run the tests, then verify search and exercise details offline. For a catalog update, follow the data refresh steps in this README and rerun the count and thumbnail tests. The web checkout is optional for a normal build.
+
+## Overview
+
 This is a native SwiftUI app for looking up an Orangetheory-style floor
 exercise during class. You can search **778 exercises and 1,405 coach demo
 videos** offline, filter by category, muscle, equipment, platform, or creator,
